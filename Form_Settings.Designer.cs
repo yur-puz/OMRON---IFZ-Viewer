@@ -30,32 +30,35 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form_Settings));
             this.lbl1 = new System.Windows.Forms.Label();
-            this.panel1 = new System.Windows.Forms.Panel();
+            this.pnlLanguage = new System.Windows.Forms.Panel();
             this.lbl2 = new System.Windows.Forms.Label();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.panel4 = new System.Windows.Forms.Panel();
+            this.cmbLanguage = new System.Windows.Forms.ComboBox();
+            this.pnlVersion = new System.Windows.Forms.Panel();
             this.lblVersion = new System.Windows.Forms.Label();
             this.lbl4 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
+            this.lblEmailJerome = new System.Windows.Forms.Label();
             this.lbl3 = new System.Windows.Forms.Label();
-            this.panel2 = new System.Windows.Forms.Panel();
+            this.pnlZoom = new System.Windows.Forms.Panel();
             this.lbl5 = new System.Windows.Forms.Label();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
-            this.panel3 = new System.Windows.Forms.Panel();
+            this.cmbZoom = new System.Windows.Forms.ComboBox();
+            this.pnlBtnColor = new System.Windows.Forms.Panel();
+            this.lblPreview = new System.Windows.Forms.Label();
+            this.btnSettings = new System.Windows.Forms.Button();
             this.lbl6 = new System.Windows.Forms.Label();
-            this.colorComboBox = new System.Windows.Forms.ComboBox();
-            this.comboBox3 = new System.Windows.Forms.ComboBox();
-            this.panel5 = new System.Windows.Forms.Panel();
+            this.cmbColor = new System.Windows.Forms.ComboBox();
+            this.cmbThemeColor = new System.Windows.Forms.ComboBox();
+            this.pnlThemeColor = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.lblTitle = new System.Windows.Forms.Label();
-            this.btnSettings = new System.Windows.Forms.Button();
+            this.lblEmailYury = new System.Windows.Forms.Label();
             this.btnClose = new RoundButton();
-            this.panel1.SuspendLayout();
-            this.panel4.SuspendLayout();
-            this.panel2.SuspendLayout();
-            this.panel3.SuspendLayout();
-            this.panel5.SuspendLayout();
+            this.lblRestartToApplyTheme = new System.Windows.Forms.Label();
+            this.pnlLanguage.SuspendLayout();
+            this.pnlVersion.SuspendLayout();
+            this.pnlZoom.SuspendLayout();
+            this.pnlBtnColor.SuspendLayout();
+            this.pnlThemeColor.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -69,17 +72,17 @@
             this.lbl1.TabIndex = 0;
             this.lbl1.Text = "Personalisation";
             // 
-            // panel1
+            // pnlLanguage
             // 
-            this.panel1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.pnlLanguage.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
-            this.panel1.Controls.Add(this.lbl2);
-            this.panel1.Controls.Add(this.comboBox1);
-            this.panel1.Location = new System.Drawing.Point(15, 127);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(849, 71);
-            this.panel1.TabIndex = 4;
+            this.pnlLanguage.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pnlLanguage.Controls.Add(this.lbl2);
+            this.pnlLanguage.Controls.Add(this.cmbLanguage);
+            this.pnlLanguage.Location = new System.Drawing.Point(15, 127);
+            this.pnlLanguage.Name = "pnlLanguage";
+            this.pnlLanguage.Size = new System.Drawing.Size(849, 71);
+            this.pnlLanguage.TabIndex = 4;
             // 
             // lbl2
             // 
@@ -94,32 +97,32 @@
             this.lbl2.Text = "Langue";
             this.lbl2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // comboBox1
+            // cmbLanguage
             // 
-            this.comboBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.comboBox1.FlatStyle = System.Windows.Forms.FlatStyle.System;
-            this.comboBox1.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Items.AddRange(new object[] {
+            this.cmbLanguage.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cmbLanguage.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.cmbLanguage.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbLanguage.FormattingEnabled = true;
+            this.cmbLanguage.Items.AddRange(new object[] {
             "Français",
             "English"});
-            this.comboBox1.Location = new System.Drawing.Point(597, 25);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(243, 25);
-            this.comboBox1.TabIndex = 0;
-            this.comboBox1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
+            this.cmbLanguage.Location = new System.Drawing.Point(597, 25);
+            this.cmbLanguage.Name = "cmbLanguage";
+            this.cmbLanguage.Size = new System.Drawing.Size(243, 25);
+            this.cmbLanguage.TabIndex = 0;
+            this.cmbLanguage.SelectedIndexChanged += new System.EventHandler(this.cmbLanguage_SelectedIndexChanged);
             // 
-            // panel4
+            // pnlVersion
             // 
-            this.panel4.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.pnlVersion.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
-            this.panel4.Controls.Add(this.lblVersion);
-            this.panel4.Controls.Add(this.lbl4);
-            this.panel4.Location = new System.Drawing.Point(15, 485);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(849, 71);
-            this.panel4.TabIndex = 5;
+            this.pnlVersion.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pnlVersion.Controls.Add(this.lblVersion);
+            this.pnlVersion.Controls.Add(this.lbl4);
+            this.pnlVersion.Location = new System.Drawing.Point(15, 485);
+            this.pnlVersion.Name = "pnlVersion";
+            this.pnlVersion.Size = new System.Drawing.Size(849, 71);
+            this.pnlVersion.TabIndex = 5;
             // 
             // lblVersion
             // 
@@ -144,17 +147,17 @@
             this.lbl4.Text = "Version";
             this.lbl4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // label3
+            // lblEmailJerome
             // 
-            this.label3.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
-            this.label3.Location = new System.Drawing.Point(687, 618);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(177, 26);
-            this.label3.TabIndex = 8;
-            this.label3.Text = "jerome.pinard@omron.com";
-            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.label3.Click += new System.EventHandler(this.email_Click);
+            this.lblEmailJerome.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEmailJerome.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
+            this.lblEmailJerome.Location = new System.Drawing.Point(687, 595);
+            this.lblEmailJerome.Name = "lblEmailJerome";
+            this.lblEmailJerome.Size = new System.Drawing.Size(177, 26);
+            this.lblEmailJerome.TabIndex = 8;
+            this.lblEmailJerome.Text = "pinard.jerome@gmail.com";
+            this.lblEmailJerome.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblEmailJerome.Click += new System.EventHandler(this.emailJerome_Click);
             // 
             // lbl3
             // 
@@ -166,17 +169,17 @@
             this.lbl3.TabIndex = 7;
             this.lbl3.Text = "Personalisation";
             // 
-            // panel2
+            // pnlZoom
             // 
-            this.panel2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.pnlZoom.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
-            this.panel2.Controls.Add(this.lbl5);
-            this.panel2.Controls.Add(this.comboBox2);
-            this.panel2.Location = new System.Drawing.Point(15, 201);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(849, 71);
-            this.panel2.TabIndex = 5;
+            this.pnlZoom.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pnlZoom.Controls.Add(this.lbl5);
+            this.pnlZoom.Controls.Add(this.cmbZoom);
+            this.pnlZoom.Location = new System.Drawing.Point(15, 201);
+            this.pnlZoom.Name = "pnlZoom";
+            this.pnlZoom.Size = new System.Drawing.Size(849, 71);
+            this.pnlZoom.TabIndex = 5;
             // 
             // lbl5
             // 
@@ -191,32 +194,60 @@
             this.lbl5.Text = "Préférence de zoom";
             this.lbl5.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // comboBox2
+            // cmbZoom
             // 
-            this.comboBox2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.comboBox2.FlatStyle = System.Windows.Forms.FlatStyle.System;
-            this.comboBox2.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Items.AddRange(new object[] {
+            this.cmbZoom.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cmbZoom.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.cmbZoom.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbZoom.FormattingEnabled = true;
+            this.cmbZoom.Items.AddRange(new object[] {
             "Français",
             "English"});
-            this.comboBox2.Location = new System.Drawing.Point(597, 25);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(243, 25);
-            this.comboBox2.TabIndex = 0;
-            this.comboBox2.SelectedIndexChanged += new System.EventHandler(this.comboBox2_SelectedIndexChanged);
+            this.cmbZoom.Location = new System.Drawing.Point(597, 25);
+            this.cmbZoom.Name = "cmbZoom";
+            this.cmbZoom.Size = new System.Drawing.Size(243, 25);
+            this.cmbZoom.TabIndex = 0;
+            this.cmbZoom.SelectedIndexChanged += new System.EventHandler(this.cmbZoom_SelectedIndexChanged);
             // 
-            // panel3
+            // pnlBtnColor
             // 
-            this.panel3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.pnlBtnColor.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
-            this.panel3.Controls.Add(this.lbl6);
-            this.panel3.Controls.Add(this.colorComboBox);
-            this.panel3.Location = new System.Drawing.Point(15, 275);
-            this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(849, 71);
-            this.panel3.TabIndex = 6;
+            this.pnlBtnColor.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pnlBtnColor.Controls.Add(this.lblPreview);
+            this.pnlBtnColor.Controls.Add(this.btnSettings);
+            this.pnlBtnColor.Controls.Add(this.lbl6);
+            this.pnlBtnColor.Controls.Add(this.cmbColor);
+            this.pnlBtnColor.Location = new System.Drawing.Point(15, 275);
+            this.pnlBtnColor.Name = "pnlBtnColor";
+            this.pnlBtnColor.Size = new System.Drawing.Size(849, 71);
+            this.pnlBtnColor.TabIndex = 6;
+            // 
+            // lblPreview
+            // 
+            this.lblPreview.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPreview.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
+            this.lblPreview.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblPreview.Location = new System.Drawing.Point(185, 19);
+            this.lblPreview.Name = "lblPreview";
+            this.lblPreview.Size = new System.Drawing.Size(108, 34);
+            this.lblPreview.TabIndex = 5;
+            this.lblPreview.Text = "Preview:";
+            this.lblPreview.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // btnSettings
+            // 
+            this.btnSettings.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.btnSettings.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
+            this.btnSettings.Enabled = false;
+            this.btnSettings.FlatAppearance.BorderSize = 0;
+            this.btnSettings.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSettings.Image = ((System.Drawing.Image)(resources.GetObject("btnSettings.Image")));
+            this.btnSettings.Location = new System.Drawing.Point(299, 14);
+            this.btnSettings.Name = "btnSettings";
+            this.btnSettings.Size = new System.Drawing.Size(46, 46);
+            this.btnSettings.TabIndex = 29;
+            this.btnSettings.UseVisualStyleBackColor = false;
             // 
             // lbl6
             // 
@@ -231,41 +262,44 @@
             this.lbl6.Text = "Button color";
             this.lbl6.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // colorComboBox
+            // cmbColor
             // 
-            this.colorComboBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.colorComboBox.FlatStyle = System.Windows.Forms.FlatStyle.System;
-            this.colorComboBox.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.colorComboBox.FormattingEnabled = true;
-            this.colorComboBox.Location = new System.Drawing.Point(597, 25);
-            this.colorComboBox.Name = "colorComboBox";
-            this.colorComboBox.Size = new System.Drawing.Size(243, 25);
-            this.colorComboBox.TabIndex = 0;
-            this.colorComboBox.SelectedIndexChanged += new System.EventHandler(this.ColorComboBox_SelectedIndexChanged);
+            this.cmbColor.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cmbColor.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.cmbColor.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbColor.FormattingEnabled = true;
+            this.cmbColor.Location = new System.Drawing.Point(597, 25);
+            this.cmbColor.Name = "cmbColor";
+            this.cmbColor.Size = new System.Drawing.Size(243, 25);
+            this.cmbColor.TabIndex = 0;
+            this.cmbColor.DrawItem += new System.Windows.Forms.DrawItemEventHandler(this.cmbColor_DrawItem);
+            this.cmbColor.SelectedIndexChanged += new System.EventHandler(this.cmbColor_SelectedIndexChanged);
             // 
-            // comboBox3
+            // cmbThemeColor
             // 
-            this.comboBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.comboBox3.FlatStyle = System.Windows.Forms.FlatStyle.System;
-            this.comboBox3.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboBox3.FormattingEnabled = true;
-            this.comboBox3.Location = new System.Drawing.Point(597, 25);
-            this.comboBox3.Name = "comboBox3";
-            this.comboBox3.Size = new System.Drawing.Size(243, 25);
-            this.comboBox3.TabIndex = 0;
-            this.comboBox3.SelectedIndexChanged += new System.EventHandler(this.comboBox3_SelectedIndexChanged);
+            this.cmbThemeColor.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cmbThemeColor.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.cmbThemeColor.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbThemeColor.FormattingEnabled = true;
+            this.cmbThemeColor.Location = new System.Drawing.Point(597, 25);
+            this.cmbThemeColor.Name = "cmbThemeColor";
+            this.cmbThemeColor.Size = new System.Drawing.Size(243, 25);
+            this.cmbThemeColor.TabIndex = 0;
+            this.cmbThemeColor.DrawItem += new System.Windows.Forms.DrawItemEventHandler(this.cmbThemeColor_DrawItem);
+            this.cmbThemeColor.SelectedIndexChanged += new System.EventHandler(this.cmbThemeColor_SelectedIndexChanged);
             // 
-            // panel5
+            // pnlThemeColor
             // 
-            this.panel5.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.pnlThemeColor.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
-            this.panel5.Controls.Add(this.label1);
-            this.panel5.Controls.Add(this.comboBox3);
-            this.panel5.Location = new System.Drawing.Point(15, 350);
-            this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(849, 71);
-            this.panel5.TabIndex = 7;
+            this.pnlThemeColor.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pnlThemeColor.Controls.Add(this.lblRestartToApplyTheme);
+            this.pnlThemeColor.Controls.Add(this.label1);
+            this.pnlThemeColor.Controls.Add(this.cmbThemeColor);
+            this.pnlThemeColor.Location = new System.Drawing.Point(15, 350);
+            this.pnlThemeColor.Name = "pnlThemeColor";
+            this.pnlThemeColor.Size = new System.Drawing.Size(849, 71);
+            this.pnlThemeColor.TabIndex = 7;
             // 
             // label1
             // 
@@ -303,19 +337,17 @@
             this.lblTitle.Text = "Paramètres";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // btnSettings
+            // lblEmailYury
             // 
-            this.btnSettings.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnSettings.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
-            this.btnSettings.Enabled = false;
-            this.btnSettings.FlatAppearance.BorderSize = 0;
-            this.btnSettings.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSettings.Image = ((System.Drawing.Image)(resources.GetObject("btnSettings.Image")));
-            this.btnSettings.Location = new System.Drawing.Point(227, 289);
-            this.btnSettings.Name = "btnSettings";
-            this.btnSettings.Size = new System.Drawing.Size(46, 46);
-            this.btnSettings.TabIndex = 29;
-            this.btnSettings.UseVisualStyleBackColor = false;
+            this.lblEmailYury.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEmailYury.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
+            this.lblEmailYury.Location = new System.Drawing.Point(687, 621);
+            this.lblEmailYury.Name = "lblEmailYury";
+            this.lblEmailYury.Size = new System.Drawing.Size(177, 26);
+            this.lblEmailYury.TabIndex = 30;
+            this.lblEmailYury.Text = "yury.puzino@omron.com";
+            this.lblEmailYury.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblEmailYury.Click += new System.EventHandler(this.emailYury_Click);
             // 
             // btnClose
             // 
@@ -334,32 +366,44 @@
             this.btnClose.TextColor = System.Drawing.Color.Black;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
+            // lblRestartToApplyTheme
+            // 
+            this.lblRestartToApplyTheme.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblRestartToApplyTheme.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
+            this.lblRestartToApplyTheme.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblRestartToApplyTheme.Location = new System.Drawing.Point(154, 16);
+            this.lblRestartToApplyTheme.Name = "lblRestartToApplyTheme";
+            this.lblRestartToApplyTheme.Size = new System.Drawing.Size(191, 34);
+            this.lblRestartToApplyTheme.TabIndex = 30;
+            this.lblRestartToApplyTheme.Text = "To apply Theme - restart app.";
+            this.lblRestartToApplyTheme.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
             // Form_Settings
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
             this.ClientSize = new System.Drawing.Size(876, 656);
-            this.Controls.Add(this.btnSettings);
+            this.Controls.Add(this.lblEmailYury);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.lbl1);
             this.Controls.Add(this.lbl3);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.panel1);
-            this.Controls.Add(this.panel2);
-            this.Controls.Add(this.panel3);
-            this.Controls.Add(this.panel5);
-            this.Controls.Add(this.panel4);
+            this.Controls.Add(this.lblEmailJerome);
+            this.Controls.Add(this.pnlLanguage);
+            this.Controls.Add(this.pnlZoom);
+            this.Controls.Add(this.pnlBtnColor);
+            this.Controls.Add(this.pnlThemeColor);
+            this.Controls.Add(this.pnlVersion);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "Form_Settings";
             this.Load += new System.EventHandler(this.Form_Settings_Load);
-            this.panel1.ResumeLayout(false);
-            this.panel4.ResumeLayout(false);
-            this.panel2.ResumeLayout(false);
-            this.panel3.ResumeLayout(false);
-            this.panel5.ResumeLayout(false);
+            this.pnlLanguage.ResumeLayout(false);
+            this.pnlVersion.ResumeLayout(false);
+            this.pnlZoom.ResumeLayout(false);
+            this.pnlBtnColor.ResumeLayout(false);
+            this.pnlThemeColor.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 
@@ -370,24 +414,27 @@
         private System.Windows.Forms.Label lbl1;
         private RoundButton btnClose;
         private System.Windows.Forms.Label lblTitle;
-        private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.Panel pnlLanguage;
+        private System.Windows.Forms.ComboBox cmbLanguage;
         private System.Windows.Forms.Label lbl2;
-        private System.Windows.Forms.Panel panel4;
+        private System.Windows.Forms.Panel pnlVersion;
         private System.Windows.Forms.Label lbl4;
         private System.Windows.Forms.Label lbl3;
-        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label lblEmailJerome;
         private System.Windows.Forms.Label lblVersion;
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Panel pnlZoom;
         private System.Windows.Forms.Label lbl5;
-        private System.Windows.Forms.ComboBox comboBox2;
-        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.ComboBox cmbZoom;
+        private System.Windows.Forms.Panel pnlBtnColor;
         private System.Windows.Forms.Label lbl6;
-        private System.Windows.Forms.ComboBox colorComboBox;
-        private System.Windows.Forms.ComboBox comboBox3;
-        private System.Windows.Forms.Panel panel5;
+        private System.Windows.Forms.ComboBox cmbColor;
+        private System.Windows.Forms.ComboBox cmbThemeColor;
+        private System.Windows.Forms.Panel pnlThemeColor;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button btnSettings;
+        private System.Windows.Forms.Label lblEmailYury;
+        private System.Windows.Forms.Label lblPreview;
+        private System.Windows.Forms.Label lblRestartToApplyTheme;
     }
 }

@@ -512,7 +512,11 @@ namespace OMRON_IFZ_Viewer
 					{
 						num1 = 1;
 					}
-					if (num1 == 1)
+
+					//Set >=1 instead of previous ==1 because one IFZ file can contain
+					//more than 1 image related to the same camera.
+					//Example: 21mpx ifz with 2 images per Cam0 with diff shutter/gain from Christophe P.
+					if (num1 >= 1)
 					{
 						flag = true;
 					}
@@ -558,8 +562,20 @@ namespace OMRON_IFZ_Viewer
 			{
 				if (mAGETYPE != IMAGE_TYPE.IFZ)
 				{
-					goto Label2;
-				}
+                    //goto Label2;
+
+                    if (mAGETYPE == IMAGE_TYPE.JPG || mAGETYPE == IMAGE_TYPE.TIF)
+                    {
+                        imageFileInfo.cam_dispatch = 1;
+                        return imageFileInfo;
+                    }
+                    else
+                    {
+                        imageFileInfo.cam_dispatch = 0;
+                        return imageFileInfo;
+                    }
+                }
+
 				try
 				{
 					fileStream = new FileStream(filename, FileMode.Open, FileAccess.Read);
@@ -603,19 +619,11 @@ namespace OMRON_IFZ_Viewer
 				imageFileInfo.cam_dispatch = BitConverter.ToInt32(numArray, 0);
 				return imageFileInfo;
 			}
-			imageFileInfo.cam_dispatch = 1;
-			return imageFileInfo;
-		Label2:
-			if (mAGETYPE == IMAGE_TYPE.JPG || mAGETYPE == IMAGE_TYPE.TIF)
-			{
-				imageFileInfo.cam_dispatch = 1;
-				return imageFileInfo;
-			}
-			else
-			{
-				imageFileInfo.cam_dispatch = 0;
-				return imageFileInfo;
-			}
+			
+			// unreachable code
+			// imageFileInfo.cam_dispatch = 1;
+			// return imageFileInfo;
+			//Label2:	//no need
 		}
 
 		public static IMAGE_TYPE GetImageType(string filename)
@@ -770,14 +778,22 @@ namespace OMRON_IFZ_Viewer
 						return false;
 					}
 					bayerMaster = new FiltLibIF.BayerMaster();
-					FiltLibIF.MakeByrData(FileName, ref bayerMaster);
+					bool flag = FiltLibIF.MakeByrData(FileName, ref bayerMaster);
+					if (!flag) 
+					{
+						return false; 
+					}
 					FiltLibIF.ByrtoBmp(bayerMaster, out bitmap, imageno);
 				}
 			}
 			else if (mAGETYPE == IMAGE_TYPE.IFZ)
 			{
 				bayerMaster = new FiltLibIF.BayerMaster();
-				FiltLibIF.MakeByrData(FileName, ref bayerMaster);
+				bool flag = FiltLibIF.MakeByrData(FileName, ref bayerMaster);
+				if (!flag)
+				{
+					return false;
+				}
 				FiltLibIF.ByrtoBmp(bayerMaster, out bitmap, imageno);
 			}
 			else if (mAGETYPE == IMAGE_TYPE.JPG)
@@ -829,10 +845,17 @@ namespace OMRON_IFZ_Viewer
 			bool flag = false;
 			FileStream fileStream = null;
 			ImageFileInfo imageFileInfo = FiltLibIF.GetImageFileInfo(filename);
+			
 			if (imageFileInfo.type == IMAGE_TYPE.UN_KNOWN)
-			{ 
-				throw new ApplicationException("Invalid IFZ file!");
-			}
+			{
+                //throw new ApplicationException("Invalid IFZ file!");
+
+                //no need to throw exception
+                //just correctly return false & check value in Form_DisplayImage
+                //error message popup should be done in Forms
+                return false;
+            }
+
 			try
 			{
 				try
@@ -971,6 +994,7 @@ namespace OMRON_IFZ_Viewer
 								{
 									byrArray *= 3;
 								}
+
 								if (num2 - 32 == byrArray)
 								{
 									byr.ByrArray[i].data = new byte[byrArray];
@@ -1007,7 +1031,7 @@ namespace OMRON_IFZ_Viewer
 			return flag;
 		}
 
-		public static bool savepicture(Bitmap bmp, string filename, ImageFormat fmt)
+		public static bool SavePicture(Bitmap bmp, string filename, ImageFormat fmt)
 		{
 			Bitmap bitmap = new Bitmap(bmp.Width, bmp.Height, bmp.PixelFormat);
 			Graphics.FromImage(bitmap).DrawImage(bmp, 0, 0);
@@ -1015,12 +1039,13 @@ namespace OMRON_IFZ_Viewer
 			return true;
 		}
 
-		public static bool savepicture(Bitmap bmp, string filename, ImageFormat fmt, int ratio)
+		public static bool SavePicture(Bitmap bmp, string filename, ImageFormat fmt, int ratio)
 		{
 			bool flag = true;
 			Bitmap bitmap = null;
 			int width = bmp.Width * ratio / 100;
 			int height = bmp.Height * ratio / 100;
+
 			if (bmp.PixelFormat != PixelFormat.Format8bppIndexed)
 			{
 				bitmap = new Bitmap(width, height, bmp.PixelFormat);
@@ -1030,7 +1055,7 @@ namespace OMRON_IFZ_Viewer
 			}
 			else
 			{
-				FiltLibIF.ScaleChangeForGray(bmp, out bitmap, ratio);
+				bool scaleChanged = FiltLibIF.ScaleChangeForGray(bmp, out bitmap, ratio);
 				bitmap.Save(filename, fmt);
 			}
 			return flag;
@@ -1050,6 +1075,7 @@ namespace OMRON_IFZ_Viewer
 			int num = Math.Abs(bitmapDatum.Stride);
 			int num1 = Math.Abs(bitmapDatum1.Stride);
 			double num2 = 100 / (double)ratio;
+
 			for (int i = 0; i < height; i++)
 			{
 				for (int j = 0; j < num; j++)
@@ -1058,14 +1084,17 @@ namespace OMRON_IFZ_Viewer
 					*(scan0 + i * num + j) = *(numPointer + num3 + (int)((double)j * num2));
 				}
 			}
+
 			destBmp.UnlockBits(bitmapDatum);
 			oriBmp.UnlockBits(bitmapDatum1);
 			ColorPalette palette = destBmp.Palette;
+			
 			for (int k = 0; k < (int)palette.Entries.Length; k++)
 			{
 				Color color = Color.FromArgb(k, k, k);
 				palette.Entries[k] = color;
 			}
+			
 			destBmp.Palette = palette;
 			return true;
 		}

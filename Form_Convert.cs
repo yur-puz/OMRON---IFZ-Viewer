@@ -40,7 +40,7 @@ namespace OMRON_IFZ_Viewer
             InitializeComponent();
             progressBar1.Value = 0;
             nbIFZ = Directory.GetFiles(dispImageDir, "*.ifz").Length;
-            this.TopMost = true; //permet d'avoir cette fenêtre non modale toujours devant.
+            this.TopMost = true; //allows to have this non-modal window always in front.
             //this.BringToFront();
             Region = System.Drawing.Region.FromHrgn(CreateRoundRectRgn(0, 0, Width, Height, 20, 20));
             this.ShowInTaskbar = false;
@@ -79,7 +79,8 @@ namespace OMRON_IFZ_Viewer
             }
         }
 
-        #region // Déplacement de la fenêtre
+        #region // Moving the window
+        // Déplacement de la fenêtre
 
         public const int WM_NCLBUTTONDOWN = 0xA1;
         public const int HT_CAPTION = 0x2;
@@ -121,6 +122,7 @@ namespace OMRON_IFZ_Viewer
             {
                 progressBar1.Value = 100;
             }));
+
             label1.Invoke(new MethodInvoker(delegate
             {
 
@@ -138,17 +140,20 @@ namespace OMRON_IFZ_Viewer
             Bitmap bitmap = null;
             string[] files = Directory.GetFiles(this.dispImageDir, "*.ifz");
             int num = 0;
-            for (int i = 0; i < (int)files.Length; i++)
+            int files_length = files.Length;
+
+            for (int i = 0; i < files_length; i++)
             {
-                //Permet d'annuler la tâche du background worker et de sortir de cette boucle
+                //Allows to cancel the background worker task and exit this loop.
+                //Permet d'annuler la tâche du background worker et de sortir de cette boucle.
                 if (worker.CancellationPending)
                 {
                     break;
                 }
 
-                FileName = "a construire";
+                //FileName = "a construire";
+                FileName = "to_build";  //no spaces, ASCII only
 
-               
 
                 if (FiltLibIF.CheckCaptures(files[i]))
                 {
@@ -173,8 +178,8 @@ namespace OMRON_IFZ_Viewer
                                 FileName = System.IO.Path.GetFileNameWithoutExtension(files[i]) +"_"+j.ToString()+ fileExtension;
 
 
-                            FiltLibIF.savepicture(bitmap, dispImageDir+"\\"+FileName, fmt, 100);
-                            worker.ReportProgress((i * 100 / (int)files.Length),FileName);
+                            FiltLibIF.SavePicture(bitmap, dispImageDir+"\\"+FileName, fmt, 100);
+                            worker.ReportProgress((i * 100 / files_length),FileName);
                             num++;
                         }
                     }
@@ -208,6 +213,7 @@ namespace OMRON_IFZ_Viewer
         }
         public void KillBGW()
         {
+            //We stop the BackGroundWorker if it is still indexing a folder to avoid concurrent accesses.
             //On arrête le BackGroundWorker s'il est toujours en train d'indexer un dossier pour eviter les accès concurrents
             if (backgroundWorker1.IsBusy)
             {

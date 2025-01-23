@@ -116,13 +116,14 @@ namespace OMRON_IFZ_Viewer
             this.pnlHeader.Name = "pnlHeader";
             this.pnlHeader.Size = new System.Drawing.Size(1396, 46);
             this.pnlHeader.TabIndex = 5;
-            this.pnlHeader.DoubleClick += new System.EventHandler(this.panel1_DoubleClick);
+            this.pnlHeader.DoubleClick += new System.EventHandler(this.pnlHeader_DoubleClick);
             this.pnlHeader.MouseDown += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseDown);
             this.pnlHeader.MouseMove += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseMove);
             this.pnlHeader.MouseUp += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseUp);
             // 
             // pnlImageMgmt
             // 
+            this.pnlImageMgmt.BackColor = System.Drawing.Color.Transparent;
             this.pnlImageMgmt.Controls.Add(this.btnInfo);
             this.pnlImageMgmt.Controls.Add(this.btnFlipUD);
             this.pnlImageMgmt.Controls.Add(this.btnFlipLR);
@@ -131,11 +132,11 @@ namespace OMRON_IFZ_Viewer
             this.pnlImageMgmt.Controls.Add(this.btnTrash);
             this.pnlImageMgmt.Controls.Add(this.btnRotate);
             this.pnlImageMgmt.Controls.Add(this.btnFolder);
-            this.pnlImageMgmt.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pnlImageMgmt.ForeColor = System.Drawing.SystemColors.Control;
             this.pnlImageMgmt.Location = new System.Drawing.Point(544, 0);
             this.pnlImageMgmt.Name = "pnlImageMgmt";
             this.pnlImageMgmt.Size = new System.Drawing.Size(372, 46);
-            this.pnlImageMgmt.TabIndex = 10;
+            this.pnlImageMgmt.TabIndex = 6;
             // 
             // btnInfo
             // 
@@ -147,9 +148,9 @@ namespace OMRON_IFZ_Viewer
             this.btnInfo.Location = new System.Drawing.Point(322, 0);
             this.btnInfo.Name = "btnInfo";
             this.btnInfo.Size = new System.Drawing.Size(46, 46);
-            this.btnInfo.TabIndex = 32;
+            this.btnInfo.TabIndex = 17;
             this.btnInfo.UseVisualStyleBackColor = false;
-            this.btnInfo.Click += new System.EventHandler(this.button1_Click);
+            this.btnInfo.Click += new System.EventHandler(this.btnInfo_Click);
             // 
             // btnFlipUD
             // 
@@ -161,7 +162,7 @@ namespace OMRON_IFZ_Viewer
             this.btnFlipUD.Location = new System.Drawing.Point(276, 0);
             this.btnFlipUD.Name = "btnFlipUD";
             this.btnFlipUD.Size = new System.Drawing.Size(46, 46);
-            this.btnFlipUD.TabIndex = 31;
+            this.btnFlipUD.TabIndex = 16;
             this.btnFlipUD.UseVisualStyleBackColor = false;
             this.btnFlipUD.Click += new System.EventHandler(this.btnFlipUD_Click);
             // 
@@ -175,7 +176,7 @@ namespace OMRON_IFZ_Viewer
             this.btnFlipLR.Location = new System.Drawing.Point(230, 0);
             this.btnFlipLR.Name = "btnFlipLR";
             this.btnFlipLR.Size = new System.Drawing.Size(46, 46);
-            this.btnFlipLR.TabIndex = 30;
+            this.btnFlipLR.TabIndex = 15;
             this.btnFlipLR.UseVisualStyleBackColor = false;
             this.btnFlipLR.Click += new System.EventHandler(this.btnFlipLR_Click);
             // 
@@ -189,7 +190,7 @@ namespace OMRON_IFZ_Viewer
             this.btnSettings.Location = new System.Drawing.Point(184, 0);
             this.btnSettings.Name = "btnSettings";
             this.btnSettings.Size = new System.Drawing.Size(46, 46);
-            this.btnSettings.TabIndex = 28;
+            this.btnSettings.TabIndex = 14;
             this.btnSettings.UseVisualStyleBackColor = false;
             this.btnSettings.Click += new System.EventHandler(this.btnSettings_Click);
             // 
@@ -203,7 +204,7 @@ namespace OMRON_IFZ_Viewer
             this.btnPrint.Location = new System.Drawing.Point(138, 0);
             this.btnPrint.Name = "btnPrint";
             this.btnPrint.Size = new System.Drawing.Size(46, 46);
-            this.btnPrint.TabIndex = 10;
+            this.btnPrint.TabIndex = 13;
             this.btnPrint.UseVisualStyleBackColor = false;
             this.btnPrint.Click += new System.EventHandler(this.btnPrint_Click);
             // 
@@ -217,7 +218,7 @@ namespace OMRON_IFZ_Viewer
             this.btnTrash.Location = new System.Drawing.Point(92, 0);
             this.btnTrash.Name = "btnTrash";
             this.btnTrash.Size = new System.Drawing.Size(46, 46);
-            this.btnTrash.TabIndex = 9;
+            this.btnTrash.TabIndex = 12;
             this.btnTrash.UseVisualStyleBackColor = false;
             this.btnTrash.Click += new System.EventHandler(this.btnTrash_Click);
             // 
@@ -231,7 +232,7 @@ namespace OMRON_IFZ_Viewer
             this.btnRotate.Location = new System.Drawing.Point(46, 0);
             this.btnRotate.Name = "btnRotate";
             this.btnRotate.Size = new System.Drawing.Size(46, 46);
-            this.btnRotate.TabIndex = 29;
+            this.btnRotate.TabIndex = 11;
             this.btnRotate.UseVisualStyleBackColor = false;
             this.btnRotate.Click += new System.EventHandler(this.btnRotate_Click);
             // 
@@ -245,7 +246,7 @@ namespace OMRON_IFZ_Viewer
             this.btnFolder.Location = new System.Drawing.Point(0, 0);
             this.btnFolder.Name = "btnFolder";
             this.btnFolder.Size = new System.Drawing.Size(46, 46);
-            this.btnFolder.TabIndex = 11;
+            this.btnFolder.TabIndex = 10;
             this.btnFolder.UseVisualStyleBackColor = false;
             this.btnFolder.Click += new System.EventHandler(this.btnFolder_Click);
             // 
@@ -257,7 +258,7 @@ namespace OMRON_IFZ_Viewer
             this.lblFileNb.Location = new System.Drawing.Point(485, 0);
             this.lblFileNb.Name = "lblFileNb";
             this.lblFileNb.Size = new System.Drawing.Size(59, 46);
-            this.lblFileNb.TabIndex = 11;
+            this.lblFileNb.TabIndex = 2;
             this.lblFileNb.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblName
@@ -268,7 +269,7 @@ namespace OMRON_IFZ_Viewer
             this.lblName.Location = new System.Drawing.Point(46, 0);
             this.lblName.Name = "lblName";
             this.lblName.Size = new System.Drawing.Size(439, 46);
-            this.lblName.TabIndex = 9;
+            this.lblName.TabIndex = 1;
             this.lblName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblName.MouseDown += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseDown);
             this.lblName.MouseMove += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseMove);
@@ -276,7 +277,7 @@ namespace OMRON_IFZ_Viewer
             // 
             // btnMain
             // 
-            this.btnMain.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(44)))), ((int)(((byte)(44)))), ((int)(((byte)(44)))));
+            this.btnMain.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.btnMain.Dock = System.Windows.Forms.DockStyle.Left;
             this.btnMain.FlatAppearance.BorderSize = 0;
             this.btnMain.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -284,8 +285,9 @@ namespace OMRON_IFZ_Viewer
             this.btnMain.Location = new System.Drawing.Point(0, 0);
             this.btnMain.Name = "btnMain";
             this.btnMain.Size = new System.Drawing.Size(46, 46);
-            this.btnMain.TabIndex = 8;
+            this.btnMain.TabIndex = 0;
             this.btnMain.UseVisualStyleBackColor = false;
+            this.btnMain.Click += new System.EventHandler(this.btnSettings_Click);
             // 
             // pnlControlBox
             // 
@@ -310,7 +312,7 @@ namespace OMRON_IFZ_Viewer
             this.btnReduce.Location = new System.Drawing.Point(85, 0);
             this.btnReduce.Name = "btnReduce";
             this.btnReduce.Size = new System.Drawing.Size(46, 32);
-            this.btnReduce.TabIndex = 4;
+            this.btnReduce.TabIndex = 31;
             this.btnReduce.UseVisualStyleBackColor = false;
             this.btnReduce.Visible = false;
             this.btnReduce.Click += new System.EventHandler(this.btnReduce_Click);
@@ -326,7 +328,7 @@ namespace OMRON_IFZ_Viewer
             this.btnMinimize.Location = new System.Drawing.Point(36, 0);
             this.btnMinimize.Name = "btnMinimize";
             this.btnMinimize.Size = new System.Drawing.Size(46, 32);
-            this.btnMinimize.TabIndex = 3;
+            this.btnMinimize.TabIndex = 30;
             this.btnMinimize.UseVisualStyleBackColor = false;
             this.btnMinimize.Click += new System.EventHandler(this.btnMinimize_Click);
             this.btnMinimize.MouseMove += new System.Windows.Forms.MouseEventHandler(this.pictureBox1_MouseMove);
@@ -341,7 +343,7 @@ namespace OMRON_IFZ_Viewer
             this.btnClose.Location = new System.Drawing.Point(134, 0);
             this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(46, 32);
-            this.btnClose.TabIndex = 1;
+            this.btnClose.TabIndex = 32;
             this.btnClose.UseVisualStyleBackColor = false;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             this.btnClose.MouseEnter += new System.EventHandler(this.btnClose_MouseEnter);
@@ -357,13 +359,13 @@ namespace OMRON_IFZ_Viewer
             this.btnMaximize.Location = new System.Drawing.Point(83, 0);
             this.btnMaximize.Name = "btnMaximize";
             this.btnMaximize.Size = new System.Drawing.Size(46, 32);
-            this.btnMaximize.TabIndex = 2;
+            this.btnMaximize.TabIndex = 31;
             this.btnMaximize.UseVisualStyleBackColor = false;
             this.btnMaximize.Click += new System.EventHandler(this.btnMaximize_Click);
             // 
             // pnlFooter
             // 
-            this.pnlFooter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.pnlFooter.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.pnlFooter.Controls.Add(this.cb8);
             this.pnlFooter.Controls.Add(this.cb7);
             this.pnlFooter.Controls.Add(this.cb6);
@@ -386,7 +388,7 @@ namespace OMRON_IFZ_Viewer
             this.pnlFooter.Location = new System.Drawing.Point(0, 777);
             this.pnlFooter.Name = "pnlFooter";
             this.pnlFooter.Size = new System.Drawing.Size(1396, 38);
-            this.pnlFooter.TabIndex = 6;
+            this.pnlFooter.TabIndex = 8;
             this.pnlFooter.MouseDown += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseDown);
             this.pnlFooter.MouseMove += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseMove);
             this.pnlFooter.MouseUp += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseUp);
@@ -401,7 +403,7 @@ namespace OMRON_IFZ_Viewer
             this.cb8.Location = new System.Drawing.Point(304, 0);
             this.cb8.Name = "cb8";
             this.cb8.Size = new System.Drawing.Size(38, 38);
-            this.cb8.TabIndex = 35;
+            this.cb8.TabIndex = 48;
             this.cb8.Text = "8";
             this.cb8.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.cb8.UseVisualStyleBackColor = true;
@@ -417,7 +419,7 @@ namespace OMRON_IFZ_Viewer
             this.cb7.Location = new System.Drawing.Point(266, 0);
             this.cb7.Name = "cb7";
             this.cb7.Size = new System.Drawing.Size(38, 38);
-            this.cb7.TabIndex = 34;
+            this.cb7.TabIndex = 47;
             this.cb7.Text = "7";
             this.cb7.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.cb7.UseVisualStyleBackColor = true;
@@ -433,7 +435,7 @@ namespace OMRON_IFZ_Viewer
             this.cb6.Location = new System.Drawing.Point(228, 0);
             this.cb6.Name = "cb6";
             this.cb6.Size = new System.Drawing.Size(38, 38);
-            this.cb6.TabIndex = 33;
+            this.cb6.TabIndex = 46;
             this.cb6.Text = "6";
             this.cb6.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.cb6.UseVisualStyleBackColor = true;
@@ -449,7 +451,7 @@ namespace OMRON_IFZ_Viewer
             this.cb5.Location = new System.Drawing.Point(190, 0);
             this.cb5.Name = "cb5";
             this.cb5.Size = new System.Drawing.Size(38, 38);
-            this.cb5.TabIndex = 32;
+            this.cb5.TabIndex = 45;
             this.cb5.Text = "5";
             this.cb5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.cb5.UseVisualStyleBackColor = true;
@@ -465,7 +467,7 @@ namespace OMRON_IFZ_Viewer
             this.cb4.Location = new System.Drawing.Point(152, 0);
             this.cb4.Name = "cb4";
             this.cb4.Size = new System.Drawing.Size(38, 38);
-            this.cb4.TabIndex = 31;
+            this.cb4.TabIndex = 44;
             this.cb4.Text = "4";
             this.cb4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.cb4.UseVisualStyleBackColor = true;
@@ -481,7 +483,7 @@ namespace OMRON_IFZ_Viewer
             this.cb3.Location = new System.Drawing.Point(114, 0);
             this.cb3.Name = "cb3";
             this.cb3.Size = new System.Drawing.Size(38, 38);
-            this.cb3.TabIndex = 30;
+            this.cb3.TabIndex = 43;
             this.cb3.Text = "3";
             this.cb3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.cb3.UseVisualStyleBackColor = true;
@@ -497,7 +499,7 @@ namespace OMRON_IFZ_Viewer
             this.cb2.Location = new System.Drawing.Point(76, 0);
             this.cb2.Name = "cb2";
             this.cb2.Size = new System.Drawing.Size(38, 38);
-            this.cb2.TabIndex = 29;
+            this.cb2.TabIndex = 42;
             this.cb2.Text = "2";
             this.cb2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.cb2.UseVisualStyleBackColor = true;
@@ -513,7 +515,7 @@ namespace OMRON_IFZ_Viewer
             this.cb1.Location = new System.Drawing.Point(38, 0);
             this.cb1.Name = "cb1";
             this.cb1.Size = new System.Drawing.Size(38, 38);
-            this.cb1.TabIndex = 28;
+            this.cb1.TabIndex = 41;
             this.cb1.Text = "1";
             this.cb1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.cb1.UseVisualStyleBackColor = true;
@@ -521,14 +523,14 @@ namespace OMRON_IFZ_Viewer
             // 
             // lblPixelPos
             // 
-            this.lblPixelPos.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.lblPixelPos.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.lblPixelPos.Dock = System.Windows.Forms.DockStyle.Right;
             this.lblPixelPos.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
             this.lblPixelPos.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
             this.lblPixelPos.Location = new System.Drawing.Point(705, 0);
             this.lblPixelPos.Name = "lblPixelPos";
             this.lblPixelPos.Size = new System.Drawing.Size(197, 38);
-            this.lblPixelPos.TabIndex = 9;
+            this.lblPixelPos.TabIndex = 49;
             this.lblPixelPos.Tag = "Use numpad or numbers or +/- to navigate through images.";
             this.lblPixelPos.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblPixelPos.MouseDown += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseDown);
@@ -537,14 +539,14 @@ namespace OMRON_IFZ_Viewer
             // 
             // lblColor
             // 
-            this.lblColor.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.lblColor.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.lblColor.Dock = System.Windows.Forms.DockStyle.Right;
             this.lblColor.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
             this.lblColor.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
             this.lblColor.Location = new System.Drawing.Point(902, 0);
             this.lblColor.Name = "lblColor";
             this.lblColor.Size = new System.Drawing.Size(38, 38);
-            this.lblColor.TabIndex = 7;
+            this.lblColor.TabIndex = 49;
             this.lblColor.Tag = "Use numpad or numbers or +/- to navigate through images.";
             this.lblColor.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblColor.MouseDown += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseDown);
@@ -553,14 +555,14 @@ namespace OMRON_IFZ_Viewer
             // 
             // lblPixelValue
             // 
-            this.lblPixelValue.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.lblPixelValue.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.lblPixelValue.Dock = System.Windows.Forms.DockStyle.Right;
             this.lblPixelValue.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold);
             this.lblPixelValue.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
             this.lblPixelValue.Location = new System.Drawing.Point(940, 0);
             this.lblPixelValue.Name = "lblPixelValue";
             this.lblPixelValue.Size = new System.Drawing.Size(197, 38);
-            this.lblPixelValue.TabIndex = 8;
+            this.lblPixelValue.TabIndex = 49;
             this.lblPixelValue.Tag = "Use numpad or numbers or +/- to navigate through images.";
             this.lblPixelValue.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblPixelValue.MouseDown += new System.Windows.Forms.MouseEventHandler(this.Borderless_MouseDown);
@@ -569,14 +571,14 @@ namespace OMRON_IFZ_Viewer
             // 
             // lblZoom
             // 
-            this.lblZoom.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.lblZoom.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.lblZoom.Dock = System.Windows.Forms.DockStyle.Right;
             this.lblZoom.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblZoom.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
             this.lblZoom.Location = new System.Drawing.Point(1137, 0);
             this.lblZoom.Name = "lblZoom";
             this.lblZoom.Size = new System.Drawing.Size(69, 38);
-            this.lblZoom.TabIndex = 6;
+            this.lblZoom.TabIndex = 50;
             this.lblZoom.Text = "100%";
             this.lblZoom.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblZoom.Click += new System.EventHandler(this.lblZoom_Click);
@@ -585,7 +587,7 @@ namespace OMRON_IFZ_Viewer
             // 
             // btnRibbon
             // 
-            this.btnRibbon.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.btnRibbon.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.btnRibbon.Dock = System.Windows.Forms.DockStyle.Left;
             this.btnRibbon.FlatAppearance.BorderSize = 0;
             this.btnRibbon.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -593,14 +595,14 @@ namespace OMRON_IFZ_Viewer
             this.btnRibbon.Location = new System.Drawing.Point(0, 0);
             this.btnRibbon.Name = "btnRibbon";
             this.btnRibbon.Size = new System.Drawing.Size(38, 38);
-            this.btnRibbon.TabIndex = 5;
+            this.btnRibbon.TabIndex = 40;
             this.btnRibbon.UseVisualStyleBackColor = false;
             this.btnRibbon.Click += new System.EventHandler(this.btnRibbon_Click);
             this.btnRibbon.Paint += new System.Windows.Forms.PaintEventHandler(this.Ctrl_Paint);
             // 
             // btnZoomOut
             // 
-            this.btnZoomOut.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.btnZoomOut.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.btnZoomOut.Dock = System.Windows.Forms.DockStyle.Right;
             this.btnZoomOut.FlatAppearance.BorderSize = 0;
             this.btnZoomOut.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -608,14 +610,14 @@ namespace OMRON_IFZ_Viewer
             this.btnZoomOut.Location = new System.Drawing.Point(1206, 0);
             this.btnZoomOut.Name = "btnZoomOut";
             this.btnZoomOut.Size = new System.Drawing.Size(38, 38);
-            this.btnZoomOut.TabIndex = 4;
+            this.btnZoomOut.TabIndex = 51;
             this.btnZoomOut.UseVisualStyleBackColor = false;
             this.btnZoomOut.Click += new System.EventHandler(this.btnZoomOut_Click);
             this.btnZoomOut.Paint += new System.Windows.Forms.PaintEventHandler(this.Ctrl_Paint);
             // 
             // btnZoomIn
             // 
-            this.btnZoomIn.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.btnZoomIn.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.btnZoomIn.Dock = System.Windows.Forms.DockStyle.Right;
             this.btnZoomIn.FlatAppearance.BorderSize = 0;
             this.btnZoomIn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -623,14 +625,14 @@ namespace OMRON_IFZ_Viewer
             this.btnZoomIn.Location = new System.Drawing.Point(1244, 0);
             this.btnZoomIn.Name = "btnZoomIn";
             this.btnZoomIn.Size = new System.Drawing.Size(38, 38);
-            this.btnZoomIn.TabIndex = 3;
+            this.btnZoomIn.TabIndex = 52;
             this.btnZoomIn.UseVisualStyleBackColor = false;
             this.btnZoomIn.Click += new System.EventHandler(this.btnZoomIn_Click);
             this.btnZoomIn.Paint += new System.Windows.Forms.PaintEventHandler(this.Ctrl_Paint);
             // 
             // btnZoomToFit
             // 
-            this.btnZoomToFit.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.btnZoomToFit.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.btnZoomToFit.Dock = System.Windows.Forms.DockStyle.Right;
             this.btnZoomToFit.FlatAppearance.BorderSize = 0;
             this.btnZoomToFit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -638,14 +640,14 @@ namespace OMRON_IFZ_Viewer
             this.btnZoomToFit.Location = new System.Drawing.Point(1282, 0);
             this.btnZoomToFit.Name = "btnZoomToFit";
             this.btnZoomToFit.Size = new System.Drawing.Size(38, 38);
-            this.btnZoomToFit.TabIndex = 2;
+            this.btnZoomToFit.TabIndex = 53;
             this.btnZoomToFit.UseVisualStyleBackColor = false;
             this.btnZoomToFit.Click += new System.EventHandler(this.btnZoomToFit_Click);
             this.btnZoomToFit.Paint += new System.Windows.Forms.PaintEventHandler(this.Ctrl_Paint);
             // 
             // btnZoomToScale
             // 
-            this.btnZoomToScale.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.btnZoomToScale.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.btnZoomToScale.Dock = System.Windows.Forms.DockStyle.Right;
             this.btnZoomToScale.FlatAppearance.BorderSize = 0;
             this.btnZoomToScale.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -653,14 +655,14 @@ namespace OMRON_IFZ_Viewer
             this.btnZoomToScale.Location = new System.Drawing.Point(1320, 0);
             this.btnZoomToScale.Name = "btnZoomToScale";
             this.btnZoomToScale.Size = new System.Drawing.Size(38, 38);
-            this.btnZoomToScale.TabIndex = 1;
+            this.btnZoomToScale.TabIndex = 54;
             this.btnZoomToScale.UseVisualStyleBackColor = false;
             this.btnZoomToScale.Click += new System.EventHandler(this.btnZoomToScale_Click);
             this.btnZoomToScale.Paint += new System.Windows.Forms.PaintEventHandler(this.Ctrl_Paint);
             // 
             // btnFullScreen
             // 
-            this.btnFullScreen.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(39)))));
+            this.btnFullScreen.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.btnFullScreen.Dock = System.Windows.Forms.DockStyle.Right;
             this.btnFullScreen.FlatAppearance.BorderSize = 0;
             this.btnFullScreen.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -668,7 +670,7 @@ namespace OMRON_IFZ_Viewer
             this.btnFullScreen.Location = new System.Drawing.Point(1358, 0);
             this.btnFullScreen.Name = "btnFullScreen";
             this.btnFullScreen.Size = new System.Drawing.Size(38, 38);
-            this.btnFullScreen.TabIndex = 0;
+            this.btnFullScreen.TabIndex = 55;
             this.btnFullScreen.UseVisualStyleBackColor = false;
             this.btnFullScreen.Click += new System.EventHandler(this.btnFullScreen_Click);
             // 
@@ -700,7 +702,7 @@ namespace OMRON_IFZ_Viewer
             this.listByrImgView.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.Nonclickable;
             this.listByrImgView.HideSelection = false;
             this.listByrImgView.LargeImageList = this.imageList1;
-            this.listByrImgView.Location = new System.Drawing.Point(0, 639);
+            this.listByrImgView.Location = new System.Drawing.Point(0, 638);
             this.listByrImgView.Margin = new System.Windows.Forms.Padding(0);
             this.listByrImgView.Name = "listByrImgView";
             this.listByrImgView.RightToLeftLayout = true;
@@ -714,10 +716,11 @@ namespace OMRON_IFZ_Viewer
             // 
             // progressBar1
             // 
+            this.progressBar1.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.progressBar1.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.progressBar1.Location = new System.Drawing.Point(0, 776);
+            this.progressBar1.Location = new System.Drawing.Point(0, 775);
             this.progressBar1.Name = "progressBar1";
-            this.progressBar1.Size = new System.Drawing.Size(1052, 1);
+            this.progressBar1.Size = new System.Drawing.Size(1052, 2);
             this.progressBar1.TabIndex = 9;
             // 
             // openFileDialog1
@@ -729,7 +732,7 @@ namespace OMRON_IFZ_Viewer
             // 
             // pnlImageInfo
             // 
-            this.pnlImageInfo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(31)))), ((int)(((byte)(31)))));
+            this.pnlImageInfo.BackColor = global::OMRON_IFZ_Viewer.Properties.Settings.Default.ThemeColor;
             this.pnlImageInfo.Controls.Add(this.lblCamera2);
             this.pnlImageInfo.Controls.Add(this.lblCamera);
             this.pnlImageInfo.Controls.Add(this.pictureBox5);
@@ -757,7 +760,7 @@ namespace OMRON_IFZ_Viewer
             this.lblCamera2.Location = new System.Drawing.Point(42, 258);
             this.lblCamera2.Name = "lblCamera2";
             this.lblCamera2.Size = new System.Drawing.Size(276, 45);
-            this.lblCamera2.TabIndex = 45;
+            this.lblCamera2.TabIndex = 7;
             // 
             // lblCamera
             // 
@@ -766,7 +769,7 @@ namespace OMRON_IFZ_Viewer
             this.lblCamera.Location = new System.Drawing.Point(42, 235);
             this.lblCamera.Name = "lblCamera";
             this.lblCamera.Size = new System.Drawing.Size(276, 23);
-            this.lblCamera.TabIndex = 44;
+            this.lblCamera.TabIndex = 6;
             this.lblCamera.Text = "Camera";
             // 
             // pictureBox5
@@ -787,7 +790,7 @@ namespace OMRON_IFZ_Viewer
             this.linkLabel.Location = new System.Drawing.Point(42, 338);
             this.linkLabel.Name = "linkLabel";
             this.linkLabel.Size = new System.Drawing.Size(276, 142);
-            this.linkLabel.TabIndex = 42;
+            this.linkLabel.TabIndex = 9;
             this.linkLabel.TabStop = true;
             this.linkLabel.Text = "linkLabel1";
             this.linkLabel.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel1_LinkClicked);
@@ -801,7 +804,7 @@ namespace OMRON_IFZ_Viewer
             this.lblSize2.Location = new System.Drawing.Point(42, 189);
             this.lblSize2.Name = "lblSize2";
             this.lblSize2.Size = new System.Drawing.Size(276, 23);
-            this.lblSize2.TabIndex = 40;
+            this.lblSize2.TabIndex = 5;
             // 
             // lblFolder
             // 
@@ -810,7 +813,7 @@ namespace OMRON_IFZ_Viewer
             this.lblFolder.Location = new System.Drawing.Point(42, 315);
             this.lblFolder.Name = "lblFolder";
             this.lblFolder.Size = new System.Drawing.Size(276, 23);
-            this.lblFolder.TabIndex = 39;
+            this.lblFolder.TabIndex = 8;
             this.lblFolder.Text = "Chemin";
             // 
             // pictureBox4
@@ -829,7 +832,7 @@ namespace OMRON_IFZ_Viewer
             this.lblSizeInfo.Location = new System.Drawing.Point(42, 166);
             this.lblSizeInfo.Name = "lblSizeInfo";
             this.lblSizeInfo.Size = new System.Drawing.Size(276, 23);
-            this.lblSizeInfo.TabIndex = 37;
+            this.lblSizeInfo.TabIndex = 4;
             this.lblSizeInfo.Text = "Taille";
             // 
             // pictureBox3
@@ -850,7 +853,7 @@ namespace OMRON_IFZ_Viewer
             this.tbIFZName.Location = new System.Drawing.Point(42, 105);
             this.tbIFZName.Name = "tbIFZName";
             this.tbIFZName.Size = new System.Drawing.Size(276, 18);
-            this.tbIFZName.TabIndex = 35;
+            this.tbIFZName.TabIndex = 3;
             this.tbIFZName.KeyDown += new System.Windows.Forms.KeyEventHandler(this.tb_KeyDown);
             this.tbIFZName.Leave += new System.EventHandler(this.tbIFZName_Leave);
             // 
@@ -873,7 +876,7 @@ namespace OMRON_IFZ_Viewer
             this.pnlImageInfo_ClosePanel.Location = new System.Drawing.Point(286, 6);
             this.pnlImageInfo_ClosePanel.Name = "pnlImageInfo_ClosePanel";
             this.pnlImageInfo_ClosePanel.Size = new System.Drawing.Size(46, 46);
-            this.pnlImageInfo_ClosePanel.TabIndex = 33;
+            this.pnlImageInfo_ClosePanel.TabIndex = 1;
             this.pnlImageInfo_ClosePanel.UseVisualStyleBackColor = false;
             this.pnlImageInfo_ClosePanel.Click += new System.EventHandler(this.btnClosePanel_Click);
             // 
@@ -884,9 +887,9 @@ namespace OMRON_IFZ_Viewer
             this.pnlImageInfo_Title.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
             this.pnlImageInfo_Title.Location = new System.Drawing.Point(8, 18);
             this.pnlImageInfo_Title.Name = "pnlImageInfo_Title";
-            this.pnlImageInfo_Title.Size = new System.Drawing.Size(129, 28);
+            this.pnlImageInfo_Title.Size = new System.Drawing.Size(120, 28);
             this.pnlImageInfo_Title.TabIndex = 0;
-            this.pnlImageInfo_Title.Text = "Informations";
+            this.pnlImageInfo_Title.Text = "Information";
             // 
             // pictureBox1
             // 
@@ -894,7 +897,7 @@ namespace OMRON_IFZ_Viewer
             this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pictureBox1.Location = new System.Drawing.Point(0, 46);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(1052, 730);
+            this.pictureBox1.Size = new System.Drawing.Size(1052, 729);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
@@ -928,6 +931,7 @@ namespace OMRON_IFZ_Viewer
             this.StartPosition = System.Windows.Forms.FormStartPosition.Manual;
             this.Text = "OMRON - IFZ Viewer";
             this.Load += new System.EventHandler(this.Form_DisplayImage_Load);
+            this.Shown += new System.EventHandler(this.Form_DisplayImage_Shown);
             this.SizeChanged += new System.EventHandler(this.Form_DisplayImage_SizeChanged);
             this.DragDrop += new System.Windows.Forms.DragEventHandler(this.Form_DisplayImage_DragDrop);
             this.DragEnter += new System.Windows.Forms.DragEventHandler(this.Form_DisplayImage_DragEnter);
