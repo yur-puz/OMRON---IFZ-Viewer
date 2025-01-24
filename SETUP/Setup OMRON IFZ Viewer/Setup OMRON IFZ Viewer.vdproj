@@ -4,9 +4,9 @@
 "ProjectType" = "8:{978C614F-708E-4E1A-B201-565925725DBA}"
 "IsWebType" = "8:FALSE"
 "ProjectName" = "8:Setup OMRON IFZ Viewer"
-"LanguageId" = "3:1036"
+"LanguageId" = "3:1033"
 "CodePage" = "3:1252"
-"UILanguageId" = "3:1036"
+"UILanguageId" = "3:1033"
 "SccProjectName" = "8:"
 "SccLocalPath" = "8:"
 "SccAuxPath" = "8:"
@@ -29,12 +29,6 @@
         {
         "MsmKey" = "8:_163F4E1952B94B70B83C39CB24B6FA65"
         "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_34633EA496C28E4F5E382785002EE49C"
-        "OwnerKey" = "8:_064FD2EA523F413CB80E3D988ABC992D"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -63,6 +57,12 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_CD48830C25271E86E18AFEEAC45035CE"
+        "OwnerKey" = "8:_064FD2EA523F413CB80E3D988ABC992D"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_DD4FA38727D346CDBC2411ACDD30F54F"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -76,12 +76,6 @@
         "Entry"
         {
         "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_34633EA496C28E4F5E382785002EE49C"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
         "OwnerKey" = "8:_CD05B0A87BFA4A9394DBEC95785AC463"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -89,6 +83,12 @@
         {
         "MsmKey" = "8:_UNDEFINED"
         "OwnerKey" = "8:_C1BC41AE3BBB18F0752FE573E03EA141"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_CD48830C25271E86E18AFEEAC45035CE"
         "MsmSig" = "8:_UNDEFINED"
         }
     }
@@ -226,37 +226,6 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_34633EA496C28E4F5E382785002EE49C"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:System.Net.Http, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"
-                "ScatterAssemblies"
-                {
-                    "_34633EA496C28E4F5E382785002EE49C"
-                    {
-                    "Name" = "8:System.Net.Http.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:System.Net.Http.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_A0A3E0A377A84D2E877D910480ECAB13"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_88B8DE096D84441FB7AF288E9A48EA4E"
             {
             "SourcePath" = "8:..\\Bannerbmp.jpg"
@@ -359,6 +328,37 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_CD48830C25271E86E18AFEEAC45035CE"
+            {
+            "AssemblyRegister" = "3:1"
+            "AssemblyIsInGAC" = "11:FALSE"
+            "AssemblyAsmDisplayName" = "8:System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"
+                "ScatterAssemblies"
+                {
+                    "_CD48830C25271E86E18AFEEAC45035CE"
+                    {
+                    "Name" = "8:System.Net.Http.dll"
+                    "Attributes" = "3:512"
+                    }
+                }
+            "SourcePath" = "8:System.Net.Http.dll"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_A0A3E0A377A84D2E877D910480ECAB13"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:TRUE"
+            "IsolateTo" = "8:"
+            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_DD4FA38727D346CDBC2411ACDD30F54F"
             {
             "SourcePath" = "8:..\\..\\bin\\Release\\FZ-TransCoordinate.dll"
@@ -439,22 +439,22 @@
         }
         "MsiBootstrapper"
         {
-        "LangId" = "3:1036"
+        "LangId" = "3:1033"
         "RequiresElevation" = "11:FALSE"
         }
         "Product"
         {
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:IFZ Viewer"
-        "ProductCode" = "8:{596329E6-0870-4B1B-B01B-079EB630D3EE}"
-        "PackageCode" = "8:{534D652C-183F-45EA-A052-032B101C1546}"
+        "ProductCode" = "8:{FFBD71B1-E3D1-4AD6-88D1-C0B008350203}"
+        "PackageCode" = "8:{B194FB1D-445F-43FC-82C4-50DB2996B777}"
         "UpgradeCode" = "8:{899FA4B9-1D68-45D5-942E-62F2BB4E2344}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
-        "RemovePreviousVersions" = "11:FALSE"
+        "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:FALSE"
-        "ProductVersion" = "8:1.3.0"
+        "ProductVersion" = "8:1.3.13"
         "Manufacturer" = "8:OMRON"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
@@ -462,8 +462,8 @@
         "Subject" = "8:"
         "ARPCONTACT" = "8:Omron"
         "Keywords" = "8:"
-        "ARPCOMMENTS" = "8:Logiciel permettant de lire les images au format IFZ d'OMRON."
-        "ARPURLINFOABOUT" = "8:https://industrial.omron.fr/fr/home"
+        "ARPCOMMENTS" = "8:Software to view images in OMRON IFZ format."
+        "ARPURLINFOABOUT" = "8:https://industrial.omron.eu"
         "ARPPRODUCTICON" = "8:_064FD2EA523F413CB80E3D988ABC992D"
         "ARPIconIndex" = "3:32512"
         "SearchPath" = "8:"
@@ -1072,7 +1072,7 @@
         {
             "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_064FD2EA523F413CB80E3D988ABC992D"
             {
-            "SourcePath" = "8:..\\..\\obj\\Debug\\OMRON - IFZ Viewer.exe"
+            "SourcePath" = "8:..\\..\\obj\\Release\\OMRON - IFZ Viewer.exe"
             "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_A0A3E0A377A84D2E877D910480ECAB13"
