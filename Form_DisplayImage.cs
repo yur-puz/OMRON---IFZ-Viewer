@@ -622,11 +622,12 @@ namespace OMRON_IFZ_Viewer
                             (pictureBox1.Height - Properties.Resources.Next.Height) / 2.0f / zoomFac - curImageY)
                         );
 
+                    imagette.Dispose();
+
                 }
                 else if (!isMouseOverRight && isNextVisible)
                 {
                     isNextVisible = false;
-
                 }
 
                 if (isMouseOverLeft && !isPreviousVisible)
@@ -647,11 +648,12 @@ namespace OMRON_IFZ_Viewer
                         (pictureBox1.Height - Properties.Resources.Next.Height) / 2.0f / zoomFac - curImageY)
                         );
 
+                    imagette.Dispose();
+
                 }
                 else if (!isMouseOverLeft && isPreviousVisible)
                 {
                     isPreviousVisible = false;
-
                 }
 
 
@@ -701,7 +703,7 @@ namespace OMRON_IFZ_Viewer
                         break;
 
                     case Keys.P:
-                        Print01PhotosWizard();
+                        PrintImageCommon();
                         break;
 
                     case Keys.I:
@@ -1022,11 +1024,11 @@ namespace OMRON_IFZ_Viewer
 
                         case "Print":
 
-                            //Print02NewProcessStart(); //original print code
-                            Print01PhotosWizard();
+                            PrintImageCommon();
                             break;
 
                         case "Copy":
+
                             Clipboard.SetImage(bmp);
                             break;
 
@@ -1716,7 +1718,22 @@ namespace OMRON_IFZ_Viewer
 
         private void btnPrint_Click(object sender, EventArgs e)
         {
+            PrintImageCommon();
+        }
+
+        /// <summary>
+        /// Here we specify which functions we are using for printing current image.
+        /// This method should be called from all controls (buttons, icons, right-clicks, etc).
+        /// Checking different approaches here. All buggy / bad so far (2025.01).
+        /// </summary>
+        private void PrintImageCommon()
+        {
             Print01PhotosWizard();
+            
+            //Print02NewProcessStart();
+            
+            //Print03PrintPage();
+
         }
 
         /// <summary>
@@ -1731,7 +1748,6 @@ namespace OMRON_IFZ_Viewer
                 return;
             }
 
-            string TempFileName = "";
             ImageFormat fmt = ImageFormat.Bmp;
             Bitmap bitmap = null;
             FiltLibIF.BayerMaster bayerMaster = new FiltLibIF.BayerMaster();
@@ -1745,13 +1761,27 @@ namespace OMRON_IFZ_Viewer
 
             if (bitmap != null)
             {
-                TempFileName = Path.Combine(Path.GetTempPath(), System.IO.Path.GetFileNameWithoutExtension(FileName) + ".bmp");
+                //string TempFileName = Path.Combine(Path.GetTempPath(), System.IO.Path.GetFileNameWithoutExtension(FileName) + ".bmp");
+                //Fixed temp file name. Will be overwritten every time.
+                string TempFileName = Path.Combine(Path.GetTempPath(), "IFZViewerPrintTemp.bmp");
                 bool saveFlag = FiltLibIF.SavePicture(bitmap, TempFileName, fmt, 100);
+
+                //bool saveFlag = true;
+                //using (Bitmap bmp2 = new Bitmap(bmp))
+                //{
+                //    using (Bitmap newImage = new Bitmap(bmp2))
+                //    {
+                //        newImage.Save(TempFileName, ImageFormat.Bmp);
+                //    }
+                //}
+
+                bitmap.Dispose();
 
                 //TODO: check return from SavePicture()
                 if (saveFlag)
                 {
-                    this.WindowState = FormWindowState.Minimized;
+                    //this.WindowState = FormWindowState.Minimized;
+
                     //wait for remote printer to connect & check everything
                     System.Threading.Thread.Sleep(2000);
                     ShellHelper.PrintPhotosWizard(TempFileName);
@@ -1767,29 +1797,293 @@ namespace OMRON_IFZ_Viewer
         }
 
         /// <summary>
-        /// Printing image, approach 02 with new Process
+        /// Printing image, approach #2 with new Process
         /// </summary>
         private void Print02NewProcessStart()
         {
             string strUserPath = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
-            string printFilePath = strUserPath + "\\temp.jpg";
+            //string printFilePath = strUserPath + "\\IFZViewerPrintTemp.jpg";
+            //string printFilePath = strUserPath + "\\IFZViewerPrintTemp.jpeg";
+            string printFilePath = strUserPath + "\\IFZViewerPrintTemp.bmp";    //even BMP works sometimes...
+            //string printFilePath = strUserPath + "\\IFZViewerPrintTemp.png";
 
+            // JPEG
+            //using (Bitmap bmp2 = new Bitmap(bmp))
+            //{
+            //    using (Bitmap newImage = new Bitmap(bmp2))
+            //    {
+            //        newImage.Save(printFilePath, ImageFormat.Jpeg);
+            //    }
+            //}
+
+            // PNG
+            //using (Bitmap bmp2 = new Bitmap(bmp))
+            //{
+            //    using (Bitmap newImage = new Bitmap(bmp2))
+            //    {
+            //        newImage.Save(printFilePath, ImageFormat.Png);
+            //    }
+            //}
+
+            // BMP
             using (Bitmap bmp2 = new Bitmap(bmp))
             {
                 using (Bitmap newImage = new Bitmap(bmp2))
                 {
-                    newImage.Save(printFilePath, ImageFormat.Jpeg);
+                    newImage.Save(printFilePath, ImageFormat.Bmp);
                 }
             }
+
+            //FiltLibIF.SavePicture((Bitmap)bmp, printFilePath, ImageFormat.Bmp, 100);
+
+            //Bitmap releasedResource;
+            ////here we capture resource
+            //using (Bitmap newImage = new Bitmap(bmp))
+            //{
+            //    Rectangle noncrop = new Rectangle(0, 0, newImage.Width, newImage.Height);
+            //    releasedResource = newImage.Clone(noncrop, newImage.PixelFormat);
+            //}   //here we release the original resource - bitmap
+
+            ////newImage.Save(printFilePath, ImageFormat.Jpeg); //it doesn't like JPEG at all
+            ////newImage.Save(printFilePath, ImageFormat.Bmp);
+            ////newImage.Dispose();
+
+            //releasedResource.Save(printFilePath, ImageFormat.Jpeg);
+            //releasedResource.Dispose();
+
+            //EncoderParameters encoderParameters = new EncoderParameters(1);
+            //encoderParameters.Param[0] = new EncoderParameter(System.Drawing.Imaging.Encoder.Quality, 100L);
+            //ImageCodecInfo imageCodecInfo = ImageCodecInfo.GetImageEncoders().FirstOrDefault(x => x.FormatID == ImageFormat.Jpeg.Guid);
+            //using (Bitmap newImage = new Bitmap(bmp))
+            //{
+            //    newImage.Save(printFilePath, imageCodecInfo, encoderParameters);
+            //}
+            ////SaveJPG100(bmp, printFilePath);
+
+            //EncoderParameters encoderParameters = new EncoderParameters(1);
+            //encoderParameters.Param[0] = new EncoderParameter(System.Drawing.Imaging.Encoder.Quality, 100L);
+            //ImageCodecInfo imageCodecInfo = ImageCodecInfo.GetImageEncoders().FirstOrDefault(x => x.FormatID == ImageFormat.Png.Guid);
+            //using (Bitmap newImage = new Bitmap(bmp))
+            //{
+            //    newImage.Save(printFilePath, imageCodecInfo, encoderParameters);
+            //}
+
+            //try
+            //{
+            //    using (Bitmap bitmap = new Bitmap(bmp))
+            //    {
+            //        try
+            //        {
+            //            ImageCodecInfo jpegEncoder = GetEncoder(ImageFormat.Jpeg);
+            //            if (jpegEncoder == null)
+            //            {
+            //                throw new ArgumentException("No JPEG encoder");
+            //            }
+
+            //            EncoderParameters parameters = new EncoderParameters(1);
+            //            parameters.Param[0] = new EncoderParameter(System.Drawing.Imaging.Encoder.Quality, 100L);
+
+            //            string jpegPath = Path.ChangeExtension(printFilePath, "jpeg");
+            //            bitmap.Save(jpegPath, jpegEncoder, parameters);
+            //        }
+            //        catch (Exception ex)
+            //        {
+            //            throw new Exception("Failed to save BMP image as JPEG 1:", ex);
+            //        }
+            //    }
+            //}
+            //catch (Exception ex)
+            //{
+            //    throw new Exception("Failed to save BMP image as JPEG 2:", ex);
+            //}
+
+            //System.Threading.Thread.Sleep(4000);
+
             this.WindowState = FormWindowState.Minimized;
-            //pictureBox1.Image.Save(@"C:\temp.bmp");
+
             var p = new Process();
             p.StartInfo.FileName = printFilePath;
             p.StartInfo.Verb = "Print";
-            p.Start();
+
+            // This block will just open image in the default viewer.
+            //ProcessStartInfo startInfo = new ProcessStartInfo();
+            //startInfo.FileName = "rundll32.exe";
+            //startInfo.Arguments = "url.dll,FileProtocolHandler "+ printFilePath;
+            //startInfo.Verb = "Print";
+            //startInfo.UseShellExecute = false;
+            //p.StartInfo = startInfo;
+
+            try
+            {
+                p.Start();
+            }
+            catch (Exception e)
+            {
+                MessageBox.Show("Error printing: " + e.Message);
+            }
 
             //wait for remote printer to connect & check everything
-            System.Threading.Thread.Sleep(2000);
+            //System.Threading.Thread.Sleep(3000);
+
+        }
+
+        //public void SaveJPG100(this Bitmap bmp, string filename)
+        //{
+        //    EncoderParameters encoderParameters = new EncoderParameters(1);
+        //    encoderParameters.Param[0] = new EncoderParameter(System.Drawing.Imaging.Encoder.Quality, 100L);
+        //    bmp.Save(filename, GetEncoder(ImageFormat.Jpeg), encoderParameters);
+        //}
+
+        public ImageCodecInfo GetEncoder(ImageFormat format)
+        {
+            ImageCodecInfo[] codecs = ImageCodecInfo.GetImageDecoders();
+
+            foreach (ImageCodecInfo codec in codecs)
+            {
+                if (codec.FormatID == format.Guid)
+                {
+                    return codec;
+                }
+            }
+
+            return null;
+        }
+
+        /// <summary>
+        /// Printing image, approach #3 with PrintDialog
+        /// </summary>
+        private void Print03PrintPage()
+        {
+            //we cannot print what was not loaded correctly
+            if (bmp == null || !System.IO.File.Exists(FileName))
+            {
+                MessageBox.Show("Error: Cannot print current file! \r\nCheck filename and folder path!");
+                return;
+            }
+
+            ImageFormat fmt = ImageFormat.Bmp;
+            Bitmap bitmap = null;
+            FiltLibIF.BayerMaster bayerMaster = new FiltLibIF.BayerMaster();
+            FiltLibIF.MakeByrData(FileName, ref bayerMaster);
+            int num1 = bayerMaster.camno;
+            bayerMaster.ByrArray = null;
+            GC.KeepAlive(bayerMaster);
+
+            FiltLibIF.GetImageFileInfo(FileName);
+            FiltLibIF.ImageFiletoBitmap(FileName, out bitmap, currentImage, -1, -1);
+
+            if (bitmap != null)
+            {
+                //TempFileName = Path.Combine(Path.GetTempPath(), System.IO.Path.GetFileNameWithoutExtension(FileName) + ".bmp");
+                string TempFileName = Path.Combine(Path.GetTempPath(), "IFZViewerPrintTemp.bmp");
+                bool saveFlag = FiltLibIF.SavePicture(bitmap, TempFileName, fmt, 100);
+
+                //TODO: check return from SavePicture()
+                if (saveFlag)
+                {
+                    this.WindowState = FormWindowState.Minimized;
+                    
+                    //wait for remote printer to connect & check everything
+                    PrintDocument document = new PrintDocument();
+                    //document.PrintController = new StandardPrintController();
+
+                    //set page settings
+                    if (bitmap.Width > bitmap.Height)
+                    {
+                        document.DefaultPageSettings.Landscape = true;
+                        //A4 == 210x297 mm
+                        //A4 == 8.27x11.69 inch
+                        document.DefaultPageSettings.PaperSize = new PaperSize("A4", 1169, 827);
+                    }
+                    else
+                    {
+                        document.DefaultPageSettings.Landscape = false;
+                        //A4 == 210x297 mm
+                        //A4 == 8.27x11.69 inch
+                        document.DefaultPageSettings.PaperSize = new PaperSize("A4", 827, 1169);
+                    }
+
+                    
+                    document.PrinterSettings.Copies = 1;
+
+                    document.PrintPage += new PrintPageEventHandler(PrintPage);
+
+                    try
+                    {
+                        //document.Print();
+
+                        // !!! old style preview page
+                        //PrintPreviewDialog PrintPreviewDialog1 = new PrintPreviewDialog();
+                        //PrintPreviewDialog1.Document = document;
+                        //PrintPreviewDialog1.ShowDialog();
+
+                        // !!! no preview dialog
+                        //System.Windows.Forms.PrintDialog printDialog = new System.Windows.Forms.PrintDialog();
+                        //printDialog.Document = document;
+
+                        //if (printDialog.ShowDialog() == DialogResult.OK)
+                        //{
+                        //    document.Print();
+                        //}
+                        //else 
+                        //{
+                        //    MessageBox.Show("Print Cancelled");
+                        //}
+
+                        PrintPreviewDialog printDialog = new PrintPreviewDialog();
+                        printDialog.Document = document;
+                        printDialog.UseAntiAlias = true;
+
+                        if (printDialog.ShowDialog() == DialogResult.OK)
+                        {
+                            document.Print();
+                        }
+                        else
+                        {
+                            MessageBox.Show("Print Cancelled");
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        Console.WriteLine("Error printing: " + ex.Message);
+                        MessageBox.Show("Error printing: " + ex.Message);
+                    }
+                    
+                }
+
+            }
+            else
+            {
+                MessageBox.Show("Error: Cannot print temp file!");
+                return;
+            }
+        }
+
+        private void PrintPage(object sender, PrintPageEventArgs e)
+        {
+            Bitmap bitmap = null;
+            FiltLibIF.ImageFiletoBitmap(FileName, out bitmap, currentImage, -1, -1);
+
+            float tgtWidthMM = 210;
+            float tgtHeightMM = 297;
+            if (bmp.Width > bmp.Height)
+            {
+                tgtWidthMM = 297;
+                tgtHeightMM = 210;
+            }
+
+            float tgtWidthInches = tgtWidthMM / 25.4f;
+            float tgtHeightInches = tgtHeightMM / 25.4f;
+            float srcWidthPx = bmp.Width;
+            float srcHeightPx = bmp.Height;
+            float dpiX = srcWidthPx / tgtWidthInches;
+            float dpiY = srcHeightPx / tgtHeightInches;
+
+            //set printing resolution
+            bitmap.SetResolution(dpiX, dpiY);
+
+            e.Graphics.PageUnit = GraphicsUnit.Millimeter;
+            e.Graphics.DrawImage(bitmap, 0, 0, tgtWidthMM, tgtHeightMM);
         }
 
         private void btnRotate_Click(object sender, EventArgs e)
