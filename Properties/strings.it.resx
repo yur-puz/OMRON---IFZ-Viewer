@@ -169,7 +169,8 @@
     <value>La cartella è vuota! </value>
   </data>
   <data name="EmptyFolder_label2" xml:space="preserve">
-    <value>Questa cartella non contiene immagini IFZ. Selezionare una cartella con file IFZ. </value>
+    <value>Questa cartella non contiene immagini IFZ. 
+Selezionare una cartella con file IFZ. </value>
   </data>
   <data name="lblCamera" xml:space="preserve">
     <value>Info sul dispositivo </value>

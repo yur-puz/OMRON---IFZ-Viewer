@@ -169,7 +169,8 @@
     <value>Der Ordner ist leer!</value>
   </data>
   <data name="EmptyFolder_label2" xml:space="preserve">
-    <value>Dieser Ordner enthält keine IFZ-Bilder. Bitte wählen Sie einen Ordner mit IFZ-Dateien.</value>
+    <value>Dieser Ordner enthält keine IFZ-Bilder. 
+Bitte wählen Sie einen Ordner mit IFZ-Dateien.</value>
   </data>
   <data name="lblCamera" xml:space="preserve">
     <value>Geräteinformationen</value>

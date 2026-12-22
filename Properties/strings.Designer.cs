@@ -286,7 +286,8 @@ namespace OMRON_IFZ_Viewer.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to This folder does not contains any IFZ images. Please select a folder that contains IFZ..
+        ///   Looks up a localized string similar to This folder does not contain any IFZ images.
+        ///Please select a folder that contains IFZ..
         /// </summary>
         internal static string EmptyFolder_label2 {
             get {

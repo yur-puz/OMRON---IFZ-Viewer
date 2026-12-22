@@ -169,7 +169,8 @@
     <value>Le dossier est vide!</value>
   </data>
   <data name="EmptyFolder_label2" xml:space="preserve">
-    <value>Ce dossier ne contient aucune image IFZ. Merci de selectionner un dossier contenant des IFZ.</value>
+    <value>Ce dossier ne contient aucune image IFZ. 
+Merci de selectionner un dossier contenant des IFZ.</value>
   </data>
   <data name="lblCamera" xml:space="preserve">
     <value>Informations sur l'appareil</value>

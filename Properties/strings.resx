@@ -169,7 +169,8 @@
     <value>Folder is empty!</value>
   </data>
   <data name="EmptyFolder_label2" xml:space="preserve">
-    <value>This folder does not contains any IFZ images. Please select a folder that contains IFZ.</value>
+    <value>This folder does not contain any IFZ images.
+Please select a folder that contains IFZ.</value>
   </data>
   <data name="lblCamera" xml:space="preserve">
     <value>Device Info</value>
