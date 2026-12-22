@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CM_Copy" xml:space="preserve">
+    <value>Kopieren</value>
+  </data>
+  <data name="CM_CopyPath" xml:space="preserve">
+    <value>Als Pfad kopieren</value>
+  </data>
+  <data name="CM_OpenFolder" xml:space="preserve">
+    <value>Im Datei-Explorer öffnen</value>
+  </data>
+  <data name="CM_Openwith" xml:space="preserve">
+    <value>Öffnen mit</value>
+  </data>
+  <data name="CM_Saveas" xml:space="preserve">
+    <value>Speichern unter</value>
+  </data>
+  <data name="Confirm_cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Confirm_delete" xml:space="preserve">
+    <value>Löschen</value>
+  </data>
+  <data name="Confirm_label1" xml:space="preserve">
+    <value>Möchten Sie diese Datei wirklich löschen?</value>
+  </data>
+  <data name="Confirm_label2" xml:space="preserve">
+    <value>Diese Datei löschen?</value>
+  </data>
+  <data name="Convert_cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Convert_convert" xml:space="preserve">
+    <value>Konvertieren</value>
+  </data>
+  <data name="Convert_label" xml:space="preserve">
+    <value>Wählen Sie das Dateiformat und Optionen vor dem Konvertieren</value>
+  </data>
+  <data name="Convert_title" xml:space="preserve">
+    <value>IFZ-Batchkonvertierung</value>
+  </data>
+  <data name="DPI_Message" xml:space="preserve">
+    <value>Der Windows-Skalierungsfaktor beträgt {0}%, er muss auf 100% stehen, damit Zoom korrekt funktioniert!</value>
+  </data>
+  <data name="EmptyFolder_browse" xml:space="preserve">
+    <value>IFZ laden</value>
+  </data>
+  <data name="EmptyFolder_cancel" xml:space="preserve">
+    <value>Abbrechen und Schließen</value>
+  </data>
+  <data name="EmptyFolder_label1" xml:space="preserve">
+    <value>Der Ordner ist leer!</value>
+  </data>
+  <data name="EmptyFolder_label2" xml:space="preserve">
+    <value>Dieser Ordner enthält keine IFZ-Bilder. Bitte wählen Sie einen Ordner mit IFZ-Dateien.</value>
+  </data>
+  <data name="lblCamera" xml:space="preserve">
+    <value>Geräteinformationen</value>
+  </data>
+  <data name="lblColor" xml:space="preserve">
+    <value>RGB-Wert:</value>
+  </data>
+  <data name="lblFolder" xml:space="preserve">
+    <value>Dateipfad</value>
+  </data>
+  <data name="lblSize" xml:space="preserve">
+    <value>Größeninformationen</value>
+  </data>
+  <data name="Settings_btnClose" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="Settings_btnInstall" xml:space="preserve">
+    <value>Installieren</value>
+  </data>
+  <data name="Settings_cb2_opt1" xml:space="preserve">
+    <value>Zoom an Fenster anpassen</value>
+  </data>
+  <data name="Settings_cb2_opt2" xml:space="preserve">
+    <value>In Originalgröße anzeigen</value>
+  </data>
+  <data name="Settings_lbl1" xml:space="preserve">
+    <value>Personalisierung</value>
+  </data>
+  <data name="Settings_lbl2" xml:space="preserve">
+    <value>Sprache</value>
+  </data>
+  <data name="Settings_lbl3" xml:space="preserve">
+    <value>Über</value>
+  </data>
+  <data name="Settings_lbl4" xml:space="preserve">
+    <value>IFZ Viewer</value>
+  </data>
+  <data name="Settings_lbl5" xml:space="preserve">
+    <value>Zoom-Einstellungen</value>
+  </data>
+  <data name="Settings_lbl6" xml:space="preserve">
+    <value>Hintergrundfarbe der Schaltflächen</value>
+  </data>
+  <data name="Settings_lbl7" xml:space="preserve">
+    <value>Erweiterung zur Miniaturansicht von IFZ-Dateien im Explorer installieren</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value> Einstellungen</value>
+  </data>
+  <data name="tooltip_fullscreen" xml:space="preserve">
+    <value>Vollbild (F11)</value>
+  </data>
+  <data name="tooltip_zoom_realsize" xml:space="preserve">
+    <value>In Originalgröße zoomen (Strg+1)</value>
+  </data>
+  <data name="tooltip_zoom_fit" xml:space="preserve">
+    <value>Zoom an Fenster anpassen (Strg+0)</value>
+  </data>
+  <data name="tooltip_rotate" xml:space="preserve">
+    <value>Drehen (R, Strg+R)</value>
+  </data>
+  <data name="CM_Rotate" xml:space="preserve">
+    <value>Drehen (R, Strg+R)</value>
+  </data>
+  <data name="tooltip_delete" xml:space="preserve">
+    <value>Löschen (Entf)</value>
+  </data>
+  <data name="CM_Delete" xml:space="preserve">
+    <value>Löschen (Entf)</value>
+  </data>
+  <data name="tooltip_print" xml:space="preserve">
+    <value>Drucken (Strg+P)</value>
+  </data>
+  <data name="CM_Print" xml:space="preserve">
+    <value>Drucken (Strg+P)</value>
+  </data>
+  <data name="tooltip_settings" xml:space="preserve">
+    <value>Einstellungen</value>
+  </data>
+  <data name="CM_Settings" xml:space="preserve">
+    <value>Einstellungen</value>
+  </data>
+  <data name="tooltip_flip_h" xml:space="preserve">
+    <value>Bild horizontal spiegeln</value>
+  </data>
+  <data name="CM_FlipLR" xml:space="preserve">
+    <value>Bild horizontal spiegeln</value>
+  </data>
+  <data name="tooltip_flip_v" xml:space="preserve">
+    <value>Bild vertikal spiegeln</value>
+  </data>
+  <data name="CM_FlipUD" xml:space="preserve">
+    <value>Bild vertikal spiegeln</value>
+  </data>
+  <data name="tooltip_zoom_in" xml:space="preserve">
+    <value>Vergrößern (Strg +)</value>
+  </data>
+  <data name="tooltip_zoom_out" xml:space="preserve">
+    <value>Verkleinern (Strg -)</value>
+  </data>
+  <data name="tooltip_ribbon" xml:space="preserve">
+    <value>Filmstreifen anzeigen (F, Strg+F)</value>
+  </data>
+  <data name="tooltip_open_folder" xml:space="preserve">
+    <value>Ordner öffnen (Strg+O)</value>
+  </data>
+  <data name="tooltip_info" xml:space="preserve">
+    <value>Informationen (I, Strg+I)</value>
+  </data>
+  <data name="CM_Info" xml:space="preserve">
+    <value>Informationen (I, Strg+I)</value>
+  </data>
+  <data name="CM_BatchConvert" xml:space="preserve">
+    <value>Stapelverarbeitung</value>
+  </data>
+  <data name="Settings_lbl8" xml:space="preserve">
+    <value>Starten Sie neu, um das Thema anzuwenden.</value>
+  </data>
+  <data name="Settings_lbl9" xml:space="preserve">
+    <value>Vorschau</value>
+  </data>
+  <data name="lblMono" xml:space="preserve">
+    <value>Pixelwert:</value>
+  </data>
+</root>

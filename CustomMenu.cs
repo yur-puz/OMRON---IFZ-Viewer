@@ -43,13 +43,20 @@ namespace OMRON_IFZ_Viewer
             btnPrint.Text = "       " + Properties.strings.CM_Print;
             btnCopy.Text = "       "+Properties.strings.CM_Copy;
             btnOpenwith.Text = "       " + Properties.strings.CM_Openwith;
-            btnOpenFolder.Text = "       " + Properties.strings.CM_OpenFolder;
+            btnOpenInBrowser.Text = "       " + Properties.strings.CM_OpenFolder;
             btnCopyPath.Text = "       " + Properties.strings.CM_CopyPath;
             btnBatchConvert.Text = "       " + Properties.strings.CM_BatchConvert;
             //--- --- ---
-            btnErase.Text = "       " + Properties.strings.CM_Erase;
+            btnErase.Text = "       " + Properties.strings.CM_Delete;
+            btnFolder.Text = "       " + Properties.strings.CM_OpenFolder;
+            btnRotate.Text = "       " + Properties.strings.CM_Rotate;
+            btnSettings.Text = "       " + Properties.strings.CM_Settings;
+            btnFlipLR.Text = "       " + Properties.strings.CM_FlipLR;
+            btnFlipUD.Text = "       " + Properties.strings.CM_FlipUD;
+            btnInfo.Text = "       " + Properties.strings.CM_Info;
+            //--- --- ---
         }
-        
+
         private const int CS_DROPSHADOW = 0x00020000;
         protected override CreateParams CreateParams
         {
@@ -134,6 +141,63 @@ namespace OMRON_IFZ_Viewer
         private void btnErase_Click(object sender, EventArgs e)
         {
             this.ReturnValue = "Delete";
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        private void btnGetPixel_Click(object sender, EventArgs e)
+        {
+            this.ReturnValue = "GetPixelValue";
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        private void btnRotate_Click(object sender, EventArgs e)
+        {
+            this.ReturnValue = "Rotate";
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        private void btnFlipLR_Click(object sender, EventArgs e)
+        {
+            this.ReturnValue = "FlipLR";
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        private void btnFlipUD_Click(object sender, EventArgs e)
+        {
+            this.ReturnValue = "FlipUD";
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        private void btnFolder_Click(object sender, EventArgs e)
+        {
+            this.ReturnValue = "OpenFolder";
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+
+        }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            this.ReturnValue = "Delete";
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        private void btnSettings_Click(object sender, EventArgs e)
+        {
+            this.ReturnValue = "Settings";
+            this.DialogResult = DialogResult.OK;
+            this.Close();
+        }
+
+        private void btnInfo_Click(object sender, EventArgs e)
+        {
+            this.ReturnValue = "Info";
             this.DialogResult = DialogResult.OK;
             this.Close();
         }
