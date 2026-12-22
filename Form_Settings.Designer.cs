@@ -100,12 +100,16 @@
             // cmbLanguage
             // 
             this.cmbLanguage.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cmbLanguage.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbLanguage.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.cmbLanguage.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbLanguage.FormattingEnabled = true;
             this.cmbLanguage.Items.AddRange(new object[] {
+            "English",
             "Français",
-            "English"});
+            "Italiano",
+            "Deutsch",
+            "Español"});
             this.cmbLanguage.Location = new System.Drawing.Point(597, 25);
             this.cmbLanguage.Name = "cmbLanguage";
             this.cmbLanguage.Size = new System.Drawing.Size(243, 25);
@@ -197,6 +201,7 @@
             // cmbZoom
             // 
             this.cmbZoom.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cmbZoom.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbZoom.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.cmbZoom.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbZoom.FormattingEnabled = true;
@@ -265,6 +270,7 @@
             // cmbColor
             // 
             this.cmbColor.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cmbColor.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbColor.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.cmbColor.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbColor.FormattingEnabled = true;
@@ -278,6 +284,7 @@
             // cmbThemeColor
             // 
             this.cmbThemeColor.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cmbThemeColor.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbThemeColor.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.cmbThemeColor.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbThemeColor.FormattingEnabled = true;

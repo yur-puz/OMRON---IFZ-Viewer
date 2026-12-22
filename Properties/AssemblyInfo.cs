@@ -6,7 +6,7 @@ using System.Runtime.InteropServices;
 // l'ensemble d'attributs suivant. Changez les valeurs de ces attributs pour modifier les informations
 // associées à un assembly.
 [assembly: AssemblyTitle("OMRON - IFZ Viewer")]
-[assembly: AssemblyDescription("")]
+[assembly: AssemblyDescription("IFZ image file format viewer and converter")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Omron")]
 [assembly: AssemblyProduct("OMRON - IFZ Viewer")]
@@ -32,5 +32,5 @@ using System.Runtime.InteropServices;
 // Vous pouvez spécifier toutes les valeurs ou indiquer les numéros de build et de révision par défaut
 // en utilisant '*', comme indiqué ci-dessous :
  //[assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("1.3.13.0")]
-[assembly: AssemblyFileVersion("1.3.13.0")]
+[assembly: AssemblyVersion("1.3.14.0")]
+[assembly: AssemblyFileVersion("1.3.14.0")]
