@@ -156,6 +156,7 @@
     <Compile Include="RoundButton.cs">
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="Settings.cs" />
     <Compile Include="ShellHelper.cs" />
     <EmbeddedResource Include="CustomMenu.resx">
       <DependentUpon>CustomMenu.cs</DependentUpon>
@@ -183,10 +184,14 @@
       <SubType>Designer</SubType>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
+    <EmbeddedResource Include="Properties\strings.de.resx" />
+    <EmbeddedResource Include="Properties\strings.es.resx" />
     <EmbeddedResource Include="Properties\strings.fr.resx" />
+    <EmbeddedResource Include="Properties\strings.it.resx" />
     <EmbeddedResource Include="Properties\strings.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>strings.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <None Include="app.manifest" />
     <None Include="Properties\Settings.settings">
@@ -204,9 +209,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\OMRON-logo-transparent.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\2022-04-14_13-25-44.png" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\icons8-close-16.png" />
@@ -234,7 +236,6 @@
     <None Include="Resources\Enlarge.png" />
     <None Include="Resources\Settings.png" />
     <None Include="Resources\WhiteSideDecoration.png" />
-    <None Include="Resources\SideDecoration.png" />
     <None Include="Resources\minimize.png" />
     <None Include="Resources\maximize.png" />
     <None Include="Resources\close.png" />
@@ -244,37 +245,15 @@
     <None Include="Resources\Fit.png" />
     <None Include="Resources\Scale1.png" />
     <None Include="Resources\FullScreen.png" />
-    <None Include="Resources\icons8-zoom-out-26.png" />
-    <None Include="Resources\icons8-zoom-in-26.png" />
     <None Include="Resources\icons8-trash-can-26.png" />
-    <None Include="Resources\icons8-take-screenshot-26.png" />
     <None Include="Resources\icons8-subtract-26.png" />
-    <None Include="Resources\icons8-settings-26.png" />
-    <None Include="Resources\icons8-search-26.png" />
     <None Include="Resources\icons8-save-26.png" />
-    <None Include="Resources\icons8-save-26 %282%29.png" />
-    <None Include="Resources\icons8-save-26 %281%29.png" />
-    <None Include="Resources\icons8-rotate-left-26.png" />
-    <None Include="Resources\icons8-raw-26.png" />
     <None Include="Resources\icons8-plus-math-26.png" />
-    <None Include="Resources\icons8-picture-30.png" />
-    <None Include="Resources\icons8-photo-gallery-26.png" />
-    <None Include="Resources\icons8-open-file-26.png" />
     <None Include="Resources\icons8-opened-folder-26.png" />
-    <None Include="Resources\icons8-one-to-one-48.png" />
-    <None Include="Resources\icons8-normal-screen-26.png" />
-    <None Include="Resources\icons8-layers-26.png" />
     <None Include="Resources\icons8-forward-26.png" />
-    <None Include="Resources\icons8-flip-vertical-26.png" />
-    <None Include="Resources\icons8-flip-horizontal-26.png" />
-    <None Include="Resources\icons8-exit-26.png" />
-    <None Include="Resources\icons8-edit-26.png" />
-    <None Include="Resources\icons8-copy-26.png" />
-    <None Include="Resources\icons8-close-window-26.png" />
     <None Include="Resources\icons8-close-26.png" />
     <None Include="Resources\icons8-broom-26.png" />
     <None Include="Resources\icons8-back-26.png" />
-    <None Include="Resources\icons8-about-26.png" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="favicon.ico" />
@@ -298,6 +277,8 @@
     <None Include="Resources\icons8-paint-roller-26.png" />
     <None Include="Resources\FlipLR.png" />
     <None Include="Resources\FlipUD.png" />
+    <Content Include="Resources\icons8-pipette-20.png" />
+    <Content Include="Resources\icons8-pipette-26.png" />
     <Content Include="ServerRegistrationManager.exe">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
@@ -320,8 +301,6 @@
     <None Include="Resources\Localization.png" />
     <None Include="Resources\Settings_2.png" />
     <None Include="Resources\OpenWith.png" />
-    <None Include="Resources\icons8-flip-horizontal-20.png" />
-    <None Include="Resources\icons8-flip-vertical-20.png" />
     <None Include="Resources\icons8-flip-vertical-24.png" />
     <None Include="Resources\Rotate.png" />
     <None Include="Resources\SaveAs.png" />
@@ -331,7 +310,7 @@
   <ItemGroup>
     <BootstrapperPackage Include=".NETFramework,Version=v4.8">
       <Visible>False</Visible>
-      <ProductName>Microsoft .NET Framework 4.8 %28x86 et x64%29</ProductName>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
       <Install>true</Install>
     </BootstrapperPackage>
     <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">

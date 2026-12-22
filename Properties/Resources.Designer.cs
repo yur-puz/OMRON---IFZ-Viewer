@@ -233,6 +233,26 @@ namespace OMRON_IFZ_Viewer.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_pipette_20 {
+            get {
+                object obj = ResourceManager.GetObject("icons8_pipette_20", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_pipette_26 {
+            get {
+                object obj = ResourceManager.GetObject("icons8_pipette_26", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_shutdown_21 {
             get {
                 object obj = ResourceManager.GetObject("icons8-shutdown-21", resourceCulture);
